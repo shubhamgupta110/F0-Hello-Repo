@@ -15,4 +15,4 @@
 - A clone creates a local copy of a remote repository.
 
 ### Merge Conflict
-Not completed yet.
+Merge conflict practice is being prepared on the feature branch.
