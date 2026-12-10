@@ -15,4 +15,5 @@
 - A clone creates a local copy of a remote repository.
 
 ### Merge Conflict
-Merge conflict practice is being prepared on the feature branch.
+A merge conflict was created by editing the same line in two branches. It was resolved by reviewing both versions and updating the file.
+
