@@ -16,3 +16,4 @@
 
 ### Merge Conflict
 Not completed yet.
+Merge conflict practice is being prepared on the main branch.
