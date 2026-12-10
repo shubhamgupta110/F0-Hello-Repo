@@ -4,6 +4,8 @@
 ## About
 This repository is created as part of Intuware training.
 
+This repository is my starting point for learning Go and React development.
+
 The purpose of this project is to practise Git and GitHub workflows.
 
 ## What I Will Practise
